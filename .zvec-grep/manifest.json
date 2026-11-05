@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "id": "af0acd0d-ee37-4dbb-97ac-7d70ec3c00c5",
+  "name": "Workbench.wiki",
+  "path": "/home/bukaloenis/Documents/GitHub/Workbench.wiki/.zvec-grep",
+  "rootPaths": [
+    {
+      "absolutePath": "/home/bukaloenis/Documents/GitHub/Workbench.wiki",
+      "recursive": true
+    }
+  ],
+  "indexPolicy": "enabled",
+  "embedding": {
+    "provider": "local",
+    "model": "potion-code-16m-v2",
+    "dimension": 256,
+    "metric": "cosine"
+  },
+  "indexVersion": 1,
+  "createdTime": 1793843327713,
+  "updatedTime": 1793843328739,
+  "embeddingRuntime": {
+    "device": "auto"
+  }
+}
